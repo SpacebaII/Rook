@@ -4,6 +4,12 @@
 
 The technical sketches are reconstructions made for this case study. The [cover](rook.png) uses illustrative contours and routes. Measured plots use the reports described in the [evidence guide](../evidence/README.md). Each diagram opens at full size.
 
+## From capture to measurement
+
+[![Time series of objective range for the squad leader and last man during the recorded candidate run.](approach.png)](../devlog/14-candidate.md)
+
+[Recorded approaches and frame times](../devlog/14-candidate.md) · [Source samples](../evidence/approach.csv) · [All gameplay screenshots and clips](../media/README.md)
+
 ## Whiteboard
 
 [![Group-local memory and the independent player override path](board.png)](board.png)

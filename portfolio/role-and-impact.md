@@ -2,11 +2,17 @@
 
 # Product direction, simulation design and technical QA
 
-**Independent project · SpacebaII · Arma 3 · December 2026**
+**Independent military simulation project · Arma 3 · December 2026**
 
 I set the design direction for Rook, an AI behavior project for military simulation software. My goal was to make a computer-controlled squad look coordinated when viewed from above and understandable when viewed through the eyes of one member. I used my own playtests to identify failures, define the next experiment and decide which changes deserved another round of testing.
 
-The project runs in Arma 3. It is an independent game mod. The findings apply to the tested simulation. The project has no claim of military adoption, training certification or validation against real personnel.
+This is an independent game modification. The results describe specific simulated encounters. Military adoption, training certification and validation against real personnel are outside the scope of the work.
+
+## Three examples to review
+
+- [Fire-control diagnostics](../devlog/05-continuity.md) paired projectile impact counters with a soldier-level view. The first test exposed a blocked muzzle path even when the rifleman appeared well positioned from above.
+- [Formation editing](../devlog/09-editor.md) turned my tree-line placement criticism into a reversible preview, a validation pass and an explicit transfer of movement authority.
+- [Command and control](../devlog/14-candidate.md) matched a single approach to 82 timed screenshots, then checked the feature against separate trials across multiple sites.
 
 ## How my feedback changed the product
 
@@ -31,8 +37,8 @@ These are retrospective summaries of my playtest notes. Some requests became tes
 
 ## Implementation and attribution
 
-I owned the problem definition, priorities, hands-on gameplay feedback and decisions about scope. I used AI coding assistants, including Codex, Claude and DeepSeek, to help develop and review implementation, test fixtures and analysis. The devlogs were assembled with AI assistance from the project records and my feedback.
+I owned product direction, playtest evaluation, scope and acceptance decisions. Implementation, test automation, telemetry analysis and preparation of this retrospective were AI-assisted. I used scenario outcomes and direct inspection of individual behavior to decide what to retain or investigate further.
 
-The engineering work involved SQF scripting, Arma configuration, HEMTT packaging, Python telemetry analysis and local browser-based review tools. The runtime behavior used game-side rules, state and observations. Development assistants did not make live squad decisions.
+The implementation combined SQF scripting, game configuration, add-on packaging, Python event analysis and local review tooling. The runtime uses game-side state and decision rules. Inference services are outside the game loop.
 
 [How the test process worked](engineering.md) · [Read the full journal](../devlog/README.md)

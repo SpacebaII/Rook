@@ -2,7 +2,7 @@
 
 # Measurement guide and public data
 
-The journal is a retrospective of local Arma 3 development. The 13 CSV files here are compact extracts or transcriptions of project results. They omit machine details, absolute map coordinates, private identifiers and raw traces. They support recalculating the reported comparisons. Re-running the game tests requires the original builds, scenarios and loadouts, which remain separate.
+The journal is a retrospective of local Arma 3 development. The 14 CSV files here are compact extracts or transcriptions of project results. They omit machine details, absolute map coordinates, private identifiers and raw traces. They support recalculating the reported comparisons. Re-running the game tests requires the original builds, scenarios and loadouts, which remain separate.
 
 **How to read a number.** Seconds refer to simulation time unless a caption specifies video playback. A blank records no qualifying observation in the stated window or an inapplicable field. A zero count is a measured zero. Repeated observations within an encounter and opposing squads in one simulation are dependent. These comparisons are descriptive. No population effect or ranking across every map is claimed.
 
@@ -15,7 +15,7 @@ The journal is a retrospective of local Arma 3 development. The 13 CSV files her
 | [response.csv](response.csv) | One build and distance | First Contact squad summaries. A squad counted if it fired at least one bullet. Three repetitions with two squads each at 65, 175 and 310 m. |
 | [cover.csv](cover.csv) | One distance across three 29-second runs | Shared Cover movement tracker. Read left to right. Each stage is a subset of the previous stage. A subsequent shot does not establish the body was still screened at that instant. |
 
-**Recheck the reset.** Sum the last column of [response.csv](response.csv) by build. The three RC64 rows give 5 + 0 + 0. Each of the other three conditions gives 6 + 6 + 6. The public labels preserve the internal rebuild name Rook V2. The LAMBS comparison included CBA.
+**Recheck the reset.** Sum the last column of [response.csv](response.csv) by build. The three RC64 rows give 5 + 0 + 0. Each of the other three conditions gives 6 + 6 + 6. The public labels preserve the internal rebuild name Rook V2. Reference A denotes a separate AI modification with its required dependency. The same label identifies that configuration in both comparison tables. Vanilla denotes the native game controller.
 
 ## Sight and continuity
 
@@ -69,12 +69,18 @@ There were 64 encounter slots per build. Twelve lacked a full 20-second observat
 
 For the hillside rows, sum each count before division. Baseline concurrency is 76 / 355 and the candidate is 82 / 234. For the house it is 44 / 94 and 26 / 70. An unweighted mean of percentages would answer a different question.
 
+## Recorded approaches
+
+[approach.csv](approach.csv) contains three retained baseline samples, 70 intermediate samples and 82 build 18 samples. Each row captures the simulation time, surviving headcounts, leader distance to the objective and the largest remaining distance among living attackers. The last column subtracts leader range from that largest range. The most distant member can change. The value measures relative progress toward one point. Actual separation also depends on direction.
+
+The [baseline gallery](../devlog/13-fire.md) uses an incomplete capture. The [candidate gallery](../devlog/14-candidate.md) uses two separate timed image sequences. Each image is held until the next sample at four times simulation speed, rounded to the nearest 40 ms of playback. The final frame holds for 1.2 seconds. There are no synthesized in-between poses. I checked frame indices, times and counts against the matching run record. The chart traces one approach and contributes no additional trials to the transfer table.
+
 ## Shared memory
 
 The [incident review](../devlog/15-shared-state.md) describes a local event trace and two follow-up fixtures. The timestamps identify why a stale destination mattered. The final synthetic test recorded 17 passing cases out of 17. The subsequent adaptive-team run was interrupted before a terminal result. It is excluded from success counts.
 
 ## Publication boundary
 
-The field notes, project guides and source history inform the narrative. These extracts intentionally omit full game logs, recordings, game binaries, third-party assets and private source. Mockups are reconstructions. Proposed tests have no measured result.
+The public evidence includes selected, silent [gameplay excerpts and screenshots](../media/README.md), aggregate measurements and technical diagrams. I excluded unrestricted session logs, personal identifiers, playable packages, implementation files and third-party asset files. The diagrams are retrospective. Proposed tests have no measured result.
 
 [Return to the development journal](../devlog/README.md)

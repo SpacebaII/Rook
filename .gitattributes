@@ -1,4 +1,8 @@
 *.md text eol=lf
 *.csv text eol=lf
+*.html text eol=lf
 *.png binary
 *.pdf binary
+*.jpg binary
+*.webp binary
+*.mp4 binary

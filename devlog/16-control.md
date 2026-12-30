@@ -1,6 +1,6 @@
 [Rook](../README.md) / [Development journal](README.md) / 16
 
-# The next test starts without opponents
+# Movement control test plan
 
 **Proposed movement lab**
 
@@ -8,9 +8,15 @@
 
 My last request was deliberately basic. Could we make a group walk a circle, crouch together on a cue, then run a zigzag without losing control of its route? I wanted a repeatable way to separate a wrong decision from a movement the engine could not execute.
 
+![Eight infantrymen in a controlled low-carry step exercise on flat ground.](../media/16-raw.jpg)
+
+*Historical control · The original Patrol 02 recording placed eight soldiers on a test grid. The proposed trajectory tests have no gameplay capture yet.*
+
+[Review the eight-direction exercise](02-footwork.md) · [Gameplay · 0:22 · MP4 · 3.9 MB](https://raw.githubusercontent.com/SpacebaII/Rook/main/media/02-footwork.mp4)
+
 ![Proposed drills for walking a circle, changing stance on cue and running a zigzag. These are reference paths only.](../figures/control.png)
 
-## The question underneath the request
+## Path error, heading error and command authority
 
 A planner can choose a reasonable destination and still create a bad-looking turn. The next experiment should record the requested trajectory, the observed trajectory and the identity of the component currently allowed to move the actor. A route error and an ownership error need different fixes.
 
@@ -24,7 +30,7 @@ A planner can choose a reasonable destination and still create a bad-looking tur
 | Interruptions | Same path and actors | Stop, replace destination, change leader | Time to release, stale commands and route reacquisition |
 | Transfer | Reuse the same acceptance definitions | Road, mild slope and narrow obstacle | Error distribution by surface, route failures and recovery time |
 
-## What would convince me
+## Acceptance metrics
 
 **Position.** Plot actual samples over the intended track. For the circle, measure the absolute difference between observed radius and the requested radius. Report the median and 95th percentile. A single final coordinate can hide an entire bad lap.
 
@@ -40,6 +46,6 @@ The design goal has stayed consistent since [the original directional test](02-f
 
 ---
 
-Previous · [A stale destination outlived its order](15-shared-state.md)<br>
+Previous · [Shared squad state and a stale movement order](15-shared-state.md)<br>
 Return to the [case study](../README.md)<br>
 [Evidence and definitions](../evidence/README.md)
