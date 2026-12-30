@@ -1,0 +1,43 @@
+station,approach,method,choice,at_request,settled,error_m,east_error_m,north_error_m
+Tree01,A,raw,raw,both,neither,0.66,-0.346,-0.562
+Tree02,A,raw,raw,both,neither,0.223,0.22,-0.035
+Tree04,A,raw,raw,both,blind,0.225,-0.204,0.094
+Tree05,A,raw,raw,both,neither,1.02,-0.704,0.738
+Rock03,A,raw,raw,both,blind,4.443,-3.829,-2.254
+Tree01,A,checked,no route,skipped,skipped,,,
+Tree02,A,checked,direct,both,neither,0.17,0.148,0.082
+Tree04,A,checked,direct,both,open,0.468,0.452,-0.121
+Tree05,A,checked,no route,skipped,skipped,,,
+Rock03,A,checked,no route,skipped,skipped,,,
+Tree01,A,planned,no survey,skipped,skipped,,,
+Tree02,A,planned,no survey,skipped,skipped,,,
+Tree04,A,planned,no survey,skipped,skipped,,,
+Tree05,A,planned,no survey,skipped,skipped,,,
+Rock03,A,planned,adjusted,both,both,0.404,0.355,-0.191
+Tree01,B,raw,raw,both,open,0.482,0.469,0.113
+Tree02,B,raw,raw,both,neither,0.495,0.449,-0.209
+Tree04,B,raw,raw,both,blind,0.538,-0.344,0.414
+Tree05,B,raw,raw,both,open,1.217,-0.704,0.992
+Rock03,B,raw,raw,both,blind,3.612,-3.385,-1.26
+Tree01,B,checked,direct,both,open,0.551,0.469,-0.289
+Tree02,B,checked,direct,both,open,0.545,0.526,0.141
+Tree04,B,checked,direct,both,blind,0.539,-0.345,0.414
+Tree05,B,checked,no route,skipped,skipped,,,
+Rock03,B,checked,no route,skipped,skipped,,,
+Tree01,B,planned,no survey,skipped,skipped,,,
+Tree02,B,planned,no survey,skipped,skipped,,,
+Tree04,B,planned,alternate,both,open,0.352,0.338,0.1
+Tree05,B,planned,no survey,skipped,skipped,,,
+Rock03,B,planned,direct,both,both,0.193,-0.142,0.131
+Slope1,A,planned,survey,both,both,0.341,0.118,0.32
+Slope2,A,planned,survey,both,both,0.205,0.2,-0.043
+Slope8,A,planned,survey,both,both,0.855,-0.852,-0.074
+Slope9,A,planned,survey,both,both,0.295,0.202,0.215
+Slope10,A,planned,survey,both,both,0.508,0.362,-0.355
+Slope15,A,planned,survey,both,both,0.767,-0.18,0.746
+Slope16,A,planned,survey,both,both,0.309,-0.158,-0.266
+Slope22,A,planned,survey,both,both,0.464,-0.147,0.439
+Slope29,A,planned,survey,both,both,0.895,0.069,0.893
+Slope30,A,planned,survey,both,moving,2.415,2.049,-1.279
+Slope36,A,planned,survey,both,open,0.907,0.727,0.543
+Slope43,A,planned,survey,both,both,0.885,0.829,0.311

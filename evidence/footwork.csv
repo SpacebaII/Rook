@@ -1,0 +1,17 @@
+posture,request_deg,travel_deg,distance_m,start_heading_deg,end_heading_deg
+low carry,315,315.529,1.63603,0,0
+low carry,0,359.752,1.63673,0,0
+low carry,45,44.7915,1.63684,0,0
+low carry,90,90,0.980469,0,0
+low carry,270,270.539,1.14092,0,0
+low carry,225,224.458,1.02273,0,0
+low carry,180,179.458,1.00639,0,0
+low carry,135,133.905,1.02097,0,0
+rifles ready,315,317.378,0.828145,0,0
+rifles ready,0,0.101229,0.829103,0,0
+rifles ready,45,42.3861,0.96715,0,0
+rifles ready,90,90,0.662109,0,0
+rifles ready,270,270,0.66272,0,0
+rifles ready,225,225.514,0.576964,0,0
+rifles ready,180,180,0.577148,0,0
+rifles ready,135,134.537,0.576442,0,0

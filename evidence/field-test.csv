@@ -1,0 +1,7 @@
+condition,scenario,actors,end_alive,first_injury_sample_s,damage_reading,first_zero_s
+Vanilla,contact,7,7,,,
+Rook 0.3,contact,7,7,,,
+Vanilla,wound,7,7,17.120,0.53,
+Rook 0.3,wound,7,7,17.114,0.53,28.856
+Vanilla,blast,7,2,,,
+Rook 0.3,blast,7,5,,,
